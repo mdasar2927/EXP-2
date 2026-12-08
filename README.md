@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** |Sheik udhuman M | **Reg. No.:** | 212225040407|
+| **Name:** |MOHAMED ASARUDEEN M| **Reg. No.:** | 212225230174|
 |---|---|---|---|
 | **Date:** | 20/10/2026| **Batch / Section:** | 26OD2248|
 
